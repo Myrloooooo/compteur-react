@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Barrio&display=swap");
+body {
+  background-image: url("bground.gif.GIF");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
